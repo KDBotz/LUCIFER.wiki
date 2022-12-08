@@ -12,6 +12,8 @@
 - [x] Random pics
 - [x] ids and User info 
 - [x] Stats, Users, Chats, Ban, Unban, Leave, Disable, Channel
+- [x] Settings Option
+- [x] Each Group Can Set Their Own Autofilter IMDB Template 
 - [x] Spelling Check Feature
 - [x] File Store
 - [x] Auto Filter Start & Channel Send Mod
