@@ -14,8 +14,11 @@
 - [x] Stats, Users, Chats, Ban, Unban, Leave, Disable, Channel
 - [x] Spelling Check Feature
 - [x] File Store
-- [x] Autofilter Disable, Auto-Delete Disable/Enable Feature
+- [x] Auto Filter Start & Channel Send Mod
+- [x] Auto Filter Disable/Enable Feature
+- [x] Auto Filter Auto-Delete Disable/Enable Feature
 - [x] Manual Filter Auto-Delete Disable/Enable Feature
 - [x] Global Filters Feature
 - [x] Support Group Filters
+- [x] Support Group #request Feature
 - [x] Send Messages To A Particular Chat/User
