@@ -25,3 +25,4 @@
 - [x] Support Group #request Feature
 - [x] Send Messages To A Particular Chat/User
 - [x] Separate channel to be created and bot to be added as admin. when the file forwarded to the this channel, then the file will be deleted from database. (This will help to eliminate time while delete file by forward file to bot and reply /delete command each time for each file)
+- [x] From now on, you can simply delete camrips and predvds using a single click /deletefiles
